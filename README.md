@@ -28,6 +28,8 @@ The dataset includes:
 - Traveller rating
 - Destination country
 - Booking status
+- <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/62ec5d9d-b8cc-4ca2-918f-f527ea7462ee" />
+
 
 ## Project Workflow
 1. Import Python libraries.
